@@ -1,0 +1,130 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    background-color: #f5f3ef;
+    font-family: Georgia, serif;
+    color: #333;
+}
+
+.container {
+    max-width: 760px;
+    margin: auto;
+}
+
+/* Fejléc */
+
+header h1 {
+    color: #542020;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 14px;
+    margin-bottom: 35px;
+}
+
+/* Navigáció */
+
+nav {
+    border-bottom: 3px solid #542020;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+nav a {
+    color: #555;
+    margin-right: 18px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8b2929;
+    text-decoration: underline;
+}
+
+/* Kártyák */
+
+.kartya {
+    display: flex;
+    background-color: white;
+    margin-bottom: 12px;
+    min-height: 220px;
+}
+
+.kartya img {
+    width: 230px;
+    object-fit: cover;
+}
+
+.tartalom {
+    padding: 20px;
+}
+
+.tartalom h2 {
+    font-size: 22px;
+    margin-top: 5px;
+}
+
+.tartalom p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* Címkék */
+
+.cimke {
+    background-color: #e8e8e8;
+    padding: 4px 8px;
+    font-size: 13px;
+}
+
+/* Gombok */
+
+.gomb {
+    display: inline-block;
+    background-color: #193d3b;
+    color: white;
+    padding: 9px 13px;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.gomb:hover {
+    background-color: #32615d;
+}
+
+/* Lábléc */
+
+footer {
+    background-color: #eee9df;
+    padding: 20px;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+/* Mobilnézet */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 40px;
+    }
+
+    .kartya {
+        flex-direction: column;
+    }
+
+    .kartya img {
+        width: 100%;
+        height: 200px;
+    }
+
+}
